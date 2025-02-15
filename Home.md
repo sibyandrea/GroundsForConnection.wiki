@@ -1,9 +1,11 @@
-# Grounds For Connection Wiki
+# ☕ Grounds For Connection Wiki
 
-## Overview
-*Grounds For Connection* is a student-led podcast dedicated to fostering meaningful relationships between Cornell students and alumni. Through insightful conversations, we help students build professional networks, gain career guidance, and navigate their future paths with confidence.
+Welcome to the official **Grounds For Connection** Wiki! This is your go-to spot for everything about our student-led networking and coffee-chat podcast. We’re here to **help Cornell students break the ice, spark meaningful connections, and build professional networks**—one conversation at a time.  
 
-## Pages
-- [Motivation](./Motivation.md)
-- [Purpose](./Purpose.md)
-- [Team Members](./Team.md)
+📌 **Explore More:**  
+- [Why We Started This Podcast](./Motivation.md)  
+- [Our Mission & Goals](./Purpose.md)  
+- [Meet The Team](./Team.md)  
+
+Got ideas or want to get involved? **DM us on Instagram!**  
+
